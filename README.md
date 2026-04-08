@@ -3,7 +3,6 @@
 18 Jahre alt, aus Deutschland, und ich programmiere weil ich's einfach mag.  
 Kein Studium, keine Ausbildung in dem Bereich. Ich bring mir alles selbst bei, probiere Sachen aus und scheitere so oft, bis es funktioniert.
 
----
 
 ## Was ich gerade mache
 
@@ -13,13 +12,9 @@ Nebenbei baue und pflege ich **Websites** mit WordPress und Siquando Pro Web 9. 
 
 Aktuell lerne ich außerdem aktiv **JavaScript** und **C++**, beides in meinem eigenen Tempo.
 
----
-
 ## Wie ich lerne
 
 Ich lese keine Bücher von vorne bis hinten durch. Ich nehme mir ein Projekt, laufe gegen Wände und such dann die Lösung. So hab ich alles gelernt, was ich kann, und so lern ich auch weiter.
-
----
 
 ## Du willst mich erreichen?
 
